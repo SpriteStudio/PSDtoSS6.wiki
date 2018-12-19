@@ -2,6 +2,7 @@
 - [概要](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#summary)
 - [ダウンロード](https://github.com/SpriteStudio/PSDtoSS6/releases)
 - [環境](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#behavior)
+- [更新履歴master](https://github.com/SpriteStudio/PSDtoSS6/commits/master)
 
 ### 使用方法
 - [使い方](http://www.webtech.co.jp/help/ja/spritestudio/guide/tool/psdtoss6/)
