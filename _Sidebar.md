@@ -1,6 +1,6 @@
 ### 準備
-- [ダウンロード](https://github.com/SpriteStudio/PSDtoSS6/releases)
 - [概要](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#summary)
+- [ダウンロード](https://github.com/SpriteStudio/PSDtoSS6/releases)
 - [環境](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#behavior)
 
 ### 使用方法
