@@ -4,7 +4,7 @@
 - [未対応の課題](https://github.com/SpriteStudio/PSDtoSS6/issues?q=is%3Aopen+-label%3Abug+-label%3Aquestion)
 
 ### 準備
-- [ダウンロード](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#acquisition)
+- [ダウンロード](https://github.com/SpriteStudio/PSDtoSS6/releases)
 - [概要](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#summary)
 - [環境](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#behavior)
 
