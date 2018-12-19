@@ -1,8 +1,3 @@
-### アップデート
-- [更新履歴](https://github.com/SpriteStudio/PSDtoSS6/issues)
-- [既知の不具合](https://github.com/SpriteStudio/PSDtoSS6/issues?labels=bug)
-- [未対応の課題](https://github.com/SpriteStudio/PSDtoSS6/issues?q=is%3Aopen+-label%3Abug+-label%3Aquestion)
-
 ### 準備
 - [ダウンロード](https://github.com/SpriteStudio/PSDtoSS6/releases)
 - [概要](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#summary)
