@@ -13,6 +13,3 @@
 
 ### [お問い合わせ](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#inquiry)
 - <a href="https://github.com/SpriteStudio/PSDtoSS6/issues?labels=question" target="_blank">FAQ</a>
-- [不具合を報告する](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#report_issue_bug)
-- [質問を投稿する](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#report_issue_question)
-- [要望を投稿する](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#report_issue_request)
