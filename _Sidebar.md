@@ -6,7 +6,7 @@
 
 ### 使用方法
 - [使い方](http://www.webtech.co.jp/help/ja/spritestudio/guide/tool/psdtoss6/)
-- [テクニック](https://github.com/SpriteStudio/PSDtoSS/wiki/%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF)
+- [テクニック](https://github.com/SpriteStudio/PSDtoSS6/wiki/%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF)
 - [ビルド方法](https://github.com/SpriteStudio/PSDtoSS6/wiki/%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)
 
 ### [ご注意](https://github.com/SpriteStudio/PSDtoSS6/wiki/home#note)
