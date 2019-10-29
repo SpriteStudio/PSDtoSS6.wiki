@@ -1,6 +1,6 @@
 ==============================================================
 
-# PSD To SS6 v2.0.2
+# PSD To SS6 v2.0.4
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
