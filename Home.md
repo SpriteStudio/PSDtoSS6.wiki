@@ -68,7 +68,7 @@ Photoshop、Illustratorのスクリプトとコンバータを使用しPSDファ
 - SpriteStudio5での読み込みについて  
 PSDtoSS6で作成したファイルはSpriteStudio6専用です。SpriteStudio5で使用する事はできません。  
 SpriteStudio5用のデータを作成する場合は[PSDdtoSS](https://github.com/SpriteStudio/PSDtoSS)をご利用ください。
-- macOSでは、"(ダブルクォーテーション)や`(シングルクォーテーション)などの記号を含む場合にエラーとなります。  
+- macOSでは、出力フォルダの名前に "(ダブルクォーテーション) や `(シングルクォーテーション) などの記号を含む場合にエラーとなります。  
 
 ## 謝辞
 PSDtoSS6GUI は Qt LGPL版を使用して作成されています。  
