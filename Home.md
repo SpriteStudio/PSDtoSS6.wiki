@@ -56,7 +56,7 @@ Photoshop、Illustratorのスクリプトとコンバータを使用しPSDファ
   
 ### PSDtoSS6の動作を確認しているOSのバージョン  
  - Windows版	：7、8.1、10  
- - Mac版		：El Capitan(10.11)、Sierra(10.12)
+ - Mac版		：Catalina 以降
   
 ## <a name="procedure">使い方 
 [OPTPiX Help Center - PSDtoSS6 PSDからSpriteStudio 6用データ生成](http://www.webtech.co.jp/help/ja/spritestudio/guide/tool/psdtoss6/)をご参照ください。
