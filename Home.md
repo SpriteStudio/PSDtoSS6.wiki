@@ -1,6 +1,6 @@
 ==============================================================
 
-# PSD To SS6 v2.2.1
+# PSD To SS6 v2.4.4
 
 Copyright © CRI Middleware Co., Ltd.
 
