@@ -65,6 +65,7 @@ Photoshop、Illustratorのスクリプトとコンバータを使用しPSDファ
 [テクニック集です。こちらをご参照ください。](https://github.com/SpriteStudio/PSDtoSS/wiki/%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF)
 
 ## <a name="note">ご注意  
+- PSDのファイル名、レイヤー名に全角文字を使用することはできません。詳しくは[こちら](https://www.webtech.co.jp/help/ja/spritestudio/guide/tool/psdtoss6/#script_caution)もご確認ください。
 - SpriteStudio5での読み込みについて  
 PSDtoSS6で作成したファイルはSpriteStudio6専用です。SpriteStudio5で使用する事はできません。  
 SpriteStudio5用のデータを作成する場合は[PSDdtoSS](https://github.com/SpriteStudio/PSDtoSS)をご利用ください。
