@@ -8,13 +8,18 @@ Copyright © CRI Middleware Co., Ltd.
 ![画像](https://github.com/SpriteStudio/PSDtoSS6/blob/master/gui/images/icon.png)
 ## <a name="summary">概要  
 - PSDtoSS6とは  
-Photoshop、Illustratorのスクリプトとコンバータを使用しPSDファイル等のレイヤー画像からSpriteStudio6用のssce、ssae、sspjを作成するコンバータです。  
+Photoshop、Illustrator 専用スクリプトとコンバータで構成されており、PSDファイルのレイヤー画像からSpriteStudio用のssce、ssae、sspjを生成するツールです。  
 レイヤーまたはグループを１パーツとし、透明部分をトリミングして１つの画像にパックし対応したssceを出力します。  
 またレイアウトを再現した状態でパーツを配置したssaeを出力する事もできます。  
 画像ツール上で絵を修正してもセルの配置を修正する必要がなくなり作業の効率化が期待できます。  
 どんなツールか[実際に使用した記事はこちら](http://www.webtech.co.jp/blog/products/spritestudio/7501/)です。  
 [紹介動画はこちら](https://www.youtube.com/watch?v=OPV0hlEPPv8)  
   
+### お知らせ
+SpriteStudio Ver.7.4.0 以降ではPSDファイルを直接 SpriteStudio にインポートすることができます。  
+これにより PSDtoSS6 のコンバータを利用する必要が無くなりました。  
+詳しくは[help center - psd import](https://www.webtech.co.jp/help/ja/spritestudio7/guide/psdinport/)をご覧ください。  
+
 - バージョンアップ時の注意  
 各画像ツールのスクリプトを更新をしてください。  
 スクリプトとコンバータのバージョンが合わない場合、正しくコンバートできない可能性があります。  
