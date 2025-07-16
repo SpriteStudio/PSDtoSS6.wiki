@@ -16,7 +16,7 @@ Photoshop、Illustrator 専用スクリプトとコンバータで構成され�
 [紹介動画はこちら](https://www.youtube.com/watch?v=OPV0hlEPPv8)  
   
 ### お知らせ
-SpriteStudio Ver.7.4.0 以降ではPSDファイルを直接 SpriteStudio にインポートすることができます。  
+SpriteStudio Ver.7.4.0 で PSDファイルを直接 SpriteStudio にインポートできるようになりました。  
 これにより PSDtoSS6 のコンバータを利用する必要が無くなりました。  
 詳しくは[help center - psd import](https://www.webtech.co.jp/help/ja/spritestudio7/guide/psdinport/)をご覧ください。  
 
