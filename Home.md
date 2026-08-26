@@ -7,10 +7,16 @@ Copyright © CRI Middleware Co., Ltd.
 ==============================================================
 ![画像](https://github.com/SpriteStudio/PSDtoSS6/blob/master/gui/images/icon.png)
 
-### お知らせ
+## お知らせ
+
+**SpriteStudio本体のPSDインポート機能をご利用ください。**
+
 SpriteStudio Ver.7.4.0 で PSDファイルを直接 SpriteStudio にインポートできるようになりました。  
 これにより PSDtoSS6 のコンバータを利用する必要が無くなりました。  
 詳しくは[ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/guide/psdinport/)をご覧ください。  
+
+2026/08/26現在 AppleSilicon の対応予定はありません。  
+macOS 27 Golden Gate 以上にアップデートされると起動できなくなりますのでご注意ください。
 
 ## <a name="summary">概要  
 - PSDtoSS6とは  
@@ -26,7 +32,7 @@ Photoshop、Illustrator 専用スクリプトとコンバータで構成され�
 スクリプトとコンバータのバージョンが合わない場合、正しくコンバートできない可能性があります。  
 
 - 免責事項  
-本ソフトウェアを利用することで発生したユーザー様の損害については、ウェブテクノロジは一切の責任を負いません。  
+本ソフトウェアを利用することで発生したユーザー様の損害については、株式会社ＣＲＩ・ミドルウェアは一切の責任を負いません。  
 予期しない不具合を含んでいる可能性がありますので、事前にデータのバックアップを取得するなどユーザー様の責任においてご利用ください。
 
 ## <a name="acquisition">ダウンロード
@@ -93,6 +99,3 @@ PSDtoSS6GUI は Qt LGPL版を使用して作成されています。
 Copyright © CRI Middleware Co., Ltd.
 
 ==============================================================
-
-* SpriteStudio, Web Technologyは、株式会社ウェブテクノロジの登録商標です。
-* その他の商品名は各社の登録商標または商標です。
